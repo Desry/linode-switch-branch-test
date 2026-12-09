@@ -1,0 +1,29 @@
+{
+  "node": "LINUX_LB_ACTIVE_PASSIVE",
+  "owner": "api_user",
+  "priority": "0",
+  "processingType": "TASK",
+  "serverNodeType": "LINUX",
+  "statisticMethod": "AVERAGE",
+  "statisticPeriod": "MONTH",
+  "taskType": "SH",
+  "customFieldValues": {
+  },
+  "processingCommand": {
+    "script": "echo \"I'm a parent\"\n\nsleep 1m"
+  },
+  "dependencies": 
+  [
+    {
+      "dependencyType": "PROCESSING_TEMPLATE",
+      "name": "PT_CHILD",
+      "processingStatus": "COMPLETED",
+      "processingTemplate": "PT_CHILD",
+      "processingType": "TASK",
+      "serverNodeType": "LINUX",
+      "taskType": "SH",
+      "timestampRelation": "EQ",
+      "timestampSelector": "SAME"
+    }
+  ]
+}
