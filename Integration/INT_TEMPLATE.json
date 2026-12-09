@@ -1,7 +1,6 @@
 {
   "inputType": "PARAMETERS",
   "integrationType": "TEMPLATE",
-  "processingTemplate": "PT_CHILD_TEMP",
   "processingType": "TASK",
   "serverNodeType": "LINUX",
   "taskType": "SH"
