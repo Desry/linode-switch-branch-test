@@ -1,4 +1,5 @@
 {
+  "description": "branch A description",
   "owner": "api_user",
   "priority": "0",
   "processingType": "TASK",
