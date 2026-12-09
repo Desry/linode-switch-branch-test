@@ -19,8 +19,8 @@
       "taskType": "SH"
     },
     {
-      "name": "CHILD_A",
-      "processingTemplate": "CHILD_A",
+      "name": "CHILD_B",
+      "processingTemplate": "CHILD_B",
       "processingType": "TASK",
       "serverNodeType": "LINUX",
       "statisticMethod": "AVERAGE",
