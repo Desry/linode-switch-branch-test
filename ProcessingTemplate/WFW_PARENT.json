@@ -17,6 +17,15 @@
       "statisticMethod": "AVERAGE",
       "statisticPeriod": "MONTH",
       "taskType": "SH"
+    },
+    {
+      "name": "CHILD_A",
+      "processingTemplate": "CHILD_A",
+      "processingType": "TASK",
+      "serverNodeType": "LINUX",
+      "statisticMethod": "AVERAGE",
+      "statisticPeriod": "MONTH",
+      "taskType": "SH"
     }
   ]
 }
